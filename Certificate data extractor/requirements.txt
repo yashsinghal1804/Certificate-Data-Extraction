@@ -1,0 +1,29 @@
+# Certificate Data Extractor - Dependencies
+# Python >= 3.9 required
+
+# Image processing
+opencv-python-headless>=4.8.0
+
+# OCR Engine
+easyocr>=1.7.0
+
+# Data validation
+pydantic>=2.0.0
+
+# LLM APIs (choose one or both)
+openai>=1.0.0
+google-generativeai>=0.3.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Additional utilities
+numpy>=1.24.0
+
+# Web application
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Database
+pymongo>=4.6.0
+
